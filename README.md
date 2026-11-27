@@ -4,8 +4,8 @@
 - **Organization:** Indian Space Research Organisation (ISRO)
 - **Category:** Software
 - **Theme:** Smart Automation
-- **Repository:** [https://github.com/vikrant-project/hackthon-demo](https://github.com/vikrant-project/hackthon-demo)
-- **Demo Video:** [https://github.com/vikrant-project/hackthon-demo/blob/main/hackthon-demo.mp4](https://github.com/vikrant-project/hackthon-demo/blob/main/hackathon-demo.mp4)
+- **Repository:** [https://github.com/dreamagent-xyz/hackthon-demo](https://github.com/dreamagent-xyz/hackthon-demo)
+- **Demo Video:** [https://github.com/dreamagent-xyz/hackthon-demo/blob/main/hackthon-demo.mp4](https://github.com/dreamagent-xyz/hackthon-demo/blob/main/hackathon-demo.mp4)
 
 ---
 
@@ -486,14 +486,14 @@ Our project directly addresses this mandate through an integrated four-part pipe
 ## 25. Repository
 
 Official project repository:  
-[https://github.com/vikrant-project/hackthon-demo](https://github.com/vikrant-project/hackthon-demo)
+[https://github.com/dreamagent-xyz/hackthon-demo](https://github.com/dreamagent-xyz/hackthon-demo)
 
 ---
 
 ## 26. Demo Video
 
 Direct link to demonstration recording:  
-[https://github.com/vikrant-project/hackthon-demo/blob/main/hackthon-demo.mp4](https://github.com/vikrant-project/hackthon-demo/blob/main/hackthon-demo.mp4)
+[https://github.com/dreamagent-xyz/hackthon-demo/blob/main/hackthon-demo.mp4](https://github.com/dreamagent-xyz/hackthon-demo/blob/main/hackthon-demo.mp4)
 
 ---
 
@@ -515,7 +515,7 @@ Direct link to demonstration recording:
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/vikrant-project/hackthon-demo.git
+git clone https://github.com/dreamagent-xyz/hackthon-demo.git
 cd hackthon-demo
 ```
 
